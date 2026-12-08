@@ -10,6 +10,116 @@ Rcpp::Rostream<true>&  Rcpp::Rcout = Rcpp::Rcpp_cout_get();
 Rcpp::Rostream<false>& Rcpp::Rcerr = Rcpp::Rcpp_cerr_get();
 #endif
 
+// rsumgamma_direct_cpp
+NumericVector rsumgamma_direct_cpp(int n, NumericVector alpha_in, NumericVector tau_in, IntegerVector seeds_in, int n_threads);
+RcppExport SEXP _sumgamma_rsumgamma_direct_cpp(SEXP nSEXP, SEXP alpha_inSEXP, SEXP tau_inSEXP, SEXP seeds_inSEXP, SEXP n_threadsSEXP) {
+BEGIN_RCPP
+    Rcpp::RObject rcpp_result_gen;
+    Rcpp::RNGScope rcpp_rngScope_gen;
+    Rcpp::traits::input_parameter< int >::type n(nSEXP);
+    Rcpp::traits::input_parameter< NumericVector >::type alpha_in(alpha_inSEXP);
+    Rcpp::traits::input_parameter< NumericVector >::type tau_in(tau_inSEXP);
+    Rcpp::traits::input_parameter< IntegerVector >::type seeds_in(seeds_inSEXP);
+    Rcpp::traits::input_parameter< int >::type n_threads(n_threadsSEXP);
+    rcpp_result_gen = Rcpp::wrap(rsumgamma_direct_cpp(n, alpha_in, tau_in, seeds_in, n_threads));
+    return rcpp_result_gen;
+END_RCPP
+}
+// compute_w_fft_ld
+NumericVector compute_w_fft_ld(int M, NumericVector logv, NumericVector alpha, NumericVector logtaun, double rel_tol);
+RcppExport SEXP _sumgamma_compute_w_fft_ld(SEXP MSEXP, SEXP logvSEXP, SEXP alphaSEXP, SEXP logtaunSEXP, SEXP rel_tolSEXP) {
+BEGIN_RCPP
+    Rcpp::RObject rcpp_result_gen;
+    Rcpp::RNGScope rcpp_rngScope_gen;
+    Rcpp::traits::input_parameter< int >::type M(MSEXP);
+    Rcpp::traits::input_parameter< NumericVector >::type logv(logvSEXP);
+    Rcpp::traits::input_parameter< NumericVector >::type alpha(alphaSEXP);
+    Rcpp::traits::input_parameter< NumericVector >::type logtaun(logtaunSEXP);
+    Rcpp::traits::input_parameter< double >::type rel_tol(rel_tolSEXP);
+    rcpp_result_gen = Rcpp::wrap(compute_w_fft_ld(M, logv, alpha, logtaun, rel_tol));
+    return rcpp_result_gen;
+END_RCPP
+}
+// psumgamma_mix_cpp
+NumericVector psumgamma_mix_cpp(NumericVector x_in, NumericVector w_in, NumericVector cw_lower, NumericVector cw_upper, double sumalpha, int i0, double tau0, bool lower_tail, bool log_p);
+RcppExport SEXP _sumgamma_psumgamma_mix_cpp(SEXP x_inSEXP, SEXP w_inSEXP, SEXP cw_lowerSEXP, SEXP cw_upperSEXP, SEXP sumalphaSEXP, SEXP i0SEXP, SEXP tau0SEXP, SEXP lower_tailSEXP, SEXP log_pSEXP) {
+BEGIN_RCPP
+    Rcpp::RObject rcpp_result_gen;
+    Rcpp::RNGScope rcpp_rngScope_gen;
+    Rcpp::traits::input_parameter< NumericVector >::type x_in(x_inSEXP);
+    Rcpp::traits::input_parameter< NumericVector >::type w_in(w_inSEXP);
+    Rcpp::traits::input_parameter< NumericVector >::type cw_lower(cw_lowerSEXP);
+    Rcpp::traits::input_parameter< NumericVector >::type cw_upper(cw_upperSEXP);
+    Rcpp::traits::input_parameter< double >::type sumalpha(sumalphaSEXP);
+    Rcpp::traits::input_parameter< int >::type i0(i0SEXP);
+    Rcpp::traits::input_parameter< double >::type tau0(tau0SEXP);
+    Rcpp::traits::input_parameter< bool >::type lower_tail(lower_tailSEXP);
+    Rcpp::traits::input_parameter< bool >::type log_p(log_pSEXP);
+    rcpp_result_gen = Rcpp::wrap(psumgamma_mix_cpp(x_in, w_in, cw_lower, cw_upper, sumalpha, i0, tau0, lower_tail, log_p));
+    return rcpp_result_gen;
+END_RCPP
+}
+// dsumgamma_mix_cpp
+NumericVector dsumgamma_mix_cpp(NumericVector x_in, NumericVector w_in, double sumalpha, int i0, double tau0, bool log_d);
+RcppExport SEXP _sumgamma_dsumgamma_mix_cpp(SEXP x_inSEXP, SEXP w_inSEXP, SEXP sumalphaSEXP, SEXP i0SEXP, SEXP tau0SEXP, SEXP log_dSEXP) {
+BEGIN_RCPP
+    Rcpp::RObject rcpp_result_gen;
+    Rcpp::RNGScope rcpp_rngScope_gen;
+    Rcpp::traits::input_parameter< NumericVector >::type x_in(x_inSEXP);
+    Rcpp::traits::input_parameter< NumericVector >::type w_in(w_inSEXP);
+    Rcpp::traits::input_parameter< double >::type sumalpha(sumalphaSEXP);
+    Rcpp::traits::input_parameter< int >::type i0(i0SEXP);
+    Rcpp::traits::input_parameter< double >::type tau0(tau0SEXP);
+    Rcpp::traits::input_parameter< bool >::type log_d(log_dSEXP);
+    rcpp_result_gen = Rcpp::wrap(dsumgamma_mix_cpp(x_in, w_in, sumalpha, i0, tau0, log_d));
+    return rcpp_result_gen;
+END_RCPP
+}
+// aggregate_gamma_params_cpp
+List aggregate_gamma_params_cpp(NumericVector alpha_in, NumericVector tau_in, double rel_tol);
+RcppExport SEXP _sumgamma_aggregate_gamma_params_cpp(SEXP alpha_inSEXP, SEXP tau_inSEXP, SEXP rel_tolSEXP) {
+BEGIN_RCPP
+    Rcpp::RObject rcpp_result_gen;
+    Rcpp::RNGScope rcpp_rngScope_gen;
+    Rcpp::traits::input_parameter< NumericVector >::type alpha_in(alpha_inSEXP);
+    Rcpp::traits::input_parameter< NumericVector >::type tau_in(tau_inSEXP);
+    Rcpp::traits::input_parameter< double >::type rel_tol(rel_tolSEXP);
+    rcpp_result_gen = Rcpp::wrap(aggregate_gamma_params_cpp(alpha_in, tau_in, rel_tol));
+    return rcpp_result_gen;
+END_RCPP
+}
+// gauss_legendre_cpp
+List gauss_legendre_cpp(int n);
+RcppExport SEXP _sumgamma_gauss_legendre_cpp(SEXP nSEXP) {
+BEGIN_RCPP
+    Rcpp::RObject rcpp_result_gen;
+    Rcpp::RNGScope rcpp_rngScope_gen;
+    Rcpp::traits::input_parameter< int >::type n(nSEXP);
+    rcpp_result_gen = Rcpp::wrap(gauss_legendre_cpp(n));
+    return rcpp_result_gen;
+END_RCPP
+}
+// psumgamma_inv_cpp
+NumericVector psumgamma_inv_cpp(NumericVector x_in, double mu, int nn, NumericVector alpha_in, NumericVector b_in, NumericVector ab_in, NumericVector a2_in, NumericVector nodes_x, NumericVector nodes_w, bool log_p, bool lower_tail);
+RcppExport SEXP _sumgamma_psumgamma_inv_cpp(SEXP x_inSEXP, SEXP muSEXP, SEXP nnSEXP, SEXP alpha_inSEXP, SEXP b_inSEXP, SEXP ab_inSEXP, SEXP a2_inSEXP, SEXP nodes_xSEXP, SEXP nodes_wSEXP, SEXP log_pSEXP, SEXP lower_tailSEXP) {
+BEGIN_RCPP
+    Rcpp::RObject rcpp_result_gen;
+    Rcpp::RNGScope rcpp_rngScope_gen;
+    Rcpp::traits::input_parameter< NumericVector >::type x_in(x_inSEXP);
+    Rcpp::traits::input_parameter< double >::type mu(muSEXP);
+    Rcpp::traits::input_parameter< int >::type nn(nnSEXP);
+    Rcpp::traits::input_parameter< NumericVector >::type alpha_in(alpha_inSEXP);
+    Rcpp::traits::input_parameter< NumericVector >::type b_in(b_inSEXP);
+    Rcpp::traits::input_parameter< NumericVector >::type ab_in(ab_inSEXP);
+    Rcpp::traits::input_parameter< NumericVector >::type a2_in(a2_inSEXP);
+    Rcpp::traits::input_parameter< NumericVector >::type nodes_x(nodes_xSEXP);
+    Rcpp::traits::input_parameter< NumericVector >::type nodes_w(nodes_wSEXP);
+    Rcpp::traits::input_parameter< bool >::type log_p(log_pSEXP);
+    Rcpp::traits::input_parameter< bool >::type lower_tail(lower_tailSEXP);
+    rcpp_result_gen = Rcpp::wrap(psumgamma_inv_cpp(x_in, mu, nn, alpha_in, b_in, ab_in, a2_in, nodes_x, nodes_w, log_p, lower_tail));
+    return rcpp_result_gen;
+END_RCPP
+}
 // psumgamma1_cpp
 NumericVector psumgamma1_cpp(NumericVector x_in, double mu, int nn, NumericVector alpha_in, NumericVector b_in, NumericVector ab_in, NumericVector a2_in, NumericVector nodes_x, NumericVector nodes_w, bool log_p, bool lower_tail);
 RcppExport SEXP _sumgamma_psumgamma1_cpp(SEXP x_inSEXP, SEXP muSEXP, SEXP nnSEXP, SEXP alpha_inSEXP, SEXP b_inSEXP, SEXP ab_inSEXP, SEXP a2_inSEXP, SEXP nodes_xSEXP, SEXP nodes_wSEXP, SEXP log_pSEXP, SEXP lower_tailSEXP) {
@@ -31,9 +141,9 @@ BEGIN_RCPP
     return rcpp_result_gen;
 END_RCPP
 }
-// dsumgamma1_cpp
-NumericVector dsumgamma1_cpp(NumericVector x_in, double mu, int nn, NumericVector alpha_in, NumericVector b_in, NumericVector ab_in, NumericVector a2_in, NumericVector nodes_x, NumericVector nodes_w, bool log_d);
-RcppExport SEXP _sumgamma_dsumgamma1_cpp(SEXP x_inSEXP, SEXP muSEXP, SEXP nnSEXP, SEXP alpha_inSEXP, SEXP b_inSEXP, SEXP ab_inSEXP, SEXP a2_inSEXP, SEXP nodes_xSEXP, SEXP nodes_wSEXP, SEXP log_dSEXP) {
+// dsumgamma_inv_cpp
+NumericVector dsumgamma_inv_cpp(NumericVector x_in, double mu, int nn, NumericVector alpha_in, NumericVector b_in, NumericVector ab_in, NumericVector a2_in, NumericVector nodes_x, NumericVector nodes_w, bool log_d);
+RcppExport SEXP _sumgamma_dsumgamma_inv_cpp(SEXP x_inSEXP, SEXP muSEXP, SEXP nnSEXP, SEXP alpha_inSEXP, SEXP b_inSEXP, SEXP ab_inSEXP, SEXP a2_inSEXP, SEXP nodes_xSEXP, SEXP nodes_wSEXP, SEXP log_dSEXP) {
 BEGIN_RCPP
     Rcpp::RObject rcpp_result_gen;
     Rcpp::RNGScope rcpp_rngScope_gen;
@@ -47,110 +157,21 @@ BEGIN_RCPP
     Rcpp::traits::input_parameter< NumericVector >::type nodes_x(nodes_xSEXP);
     Rcpp::traits::input_parameter< NumericVector >::type nodes_w(nodes_wSEXP);
     Rcpp::traits::input_parameter< bool >::type log_d(log_dSEXP);
-    rcpp_result_gen = Rcpp::wrap(dsumgamma1_cpp(x_in, mu, nn, alpha_in, b_in, ab_in, a2_in, nodes_x, nodes_w, log_d));
-    return rcpp_result_gen;
-END_RCPP
-}
-// psumgamma_series_cpp
-NumericVector psumgamma_series_cpp(NumericVector x_in, double sumalpha, double tau0, int i0, NumericVector w, NumericVector cw_lower, NumericVector cw_upper, bool lower_tail, bool log_p);
-RcppExport SEXP _sumgamma_psumgamma_series_cpp(SEXP x_inSEXP, SEXP sumalphaSEXP, SEXP tau0SEXP, SEXP i0SEXP, SEXP wSEXP, SEXP cw_lowerSEXP, SEXP cw_upperSEXP, SEXP lower_tailSEXP, SEXP log_pSEXP) {
-BEGIN_RCPP
-    Rcpp::RObject rcpp_result_gen;
-    Rcpp::RNGScope rcpp_rngScope_gen;
-    Rcpp::traits::input_parameter< NumericVector >::type x_in(x_inSEXP);
-    Rcpp::traits::input_parameter< double >::type sumalpha(sumalphaSEXP);
-    Rcpp::traits::input_parameter< double >::type tau0(tau0SEXP);
-    Rcpp::traits::input_parameter< int >::type i0(i0SEXP);
-    Rcpp::traits::input_parameter< NumericVector >::type w(wSEXP);
-    Rcpp::traits::input_parameter< NumericVector >::type cw_lower(cw_lowerSEXP);
-    Rcpp::traits::input_parameter< NumericVector >::type cw_upper(cw_upperSEXP);
-    Rcpp::traits::input_parameter< bool >::type lower_tail(lower_tailSEXP);
-    Rcpp::traits::input_parameter< bool >::type log_p(log_pSEXP);
-    rcpp_result_gen = Rcpp::wrap(psumgamma_series_cpp(x_in, sumalpha, tau0, i0, w, cw_lower, cw_upper, lower_tail, log_p));
-    return rcpp_result_gen;
-END_RCPP
-}
-// dsumgamma_series_cpp
-NumericVector dsumgamma_series_cpp(NumericVector x_in, double sumalpha, double tau0, int i0, NumericVector w, bool log_d);
-RcppExport SEXP _sumgamma_dsumgamma_series_cpp(SEXP x_inSEXP, SEXP sumalphaSEXP, SEXP tau0SEXP, SEXP i0SEXP, SEXP wSEXP, SEXP log_dSEXP) {
-BEGIN_RCPP
-    Rcpp::RObject rcpp_result_gen;
-    Rcpp::RNGScope rcpp_rngScope_gen;
-    Rcpp::traits::input_parameter< NumericVector >::type x_in(x_inSEXP);
-    Rcpp::traits::input_parameter< double >::type sumalpha(sumalphaSEXP);
-    Rcpp::traits::input_parameter< double >::type tau0(tau0SEXP);
-    Rcpp::traits::input_parameter< int >::type i0(i0SEXP);
-    Rcpp::traits::input_parameter< NumericVector >::type w(wSEXP);
-    Rcpp::traits::input_parameter< bool >::type log_d(log_dSEXP);
-    rcpp_result_gen = Rcpp::wrap(dsumgamma_series_cpp(x_in, sumalpha, tau0, i0, w, log_d));
-    return rcpp_result_gen;
-END_RCPP
-}
-// rsumgamma_series_cpp
-NumericVector rsumgamma_series_cpp(int n, double sumalpha, double tau0, int i0, NumericVector cw_lower);
-RcppExport SEXP _sumgamma_rsumgamma_series_cpp(SEXP nSEXP, SEXP sumalphaSEXP, SEXP tau0SEXP, SEXP i0SEXP, SEXP cw_lowerSEXP) {
-BEGIN_RCPP
-    Rcpp::RObject rcpp_result_gen;
-    Rcpp::RNGScope rcpp_rngScope_gen;
-    Rcpp::traits::input_parameter< int >::type n(nSEXP);
-    Rcpp::traits::input_parameter< double >::type sumalpha(sumalphaSEXP);
-    Rcpp::traits::input_parameter< double >::type tau0(tau0SEXP);
-    Rcpp::traits::input_parameter< int >::type i0(i0SEXP);
-    Rcpp::traits::input_parameter< NumericVector >::type cw_lower(cw_lowerSEXP);
-    rcpp_result_gen = Rcpp::wrap(rsumgamma_series_cpp(n, sumalpha, tau0, i0, cw_lower));
-    return rcpp_result_gen;
-END_RCPP
-}
-// compute_w_fft_ld
-NumericVector compute_w_fft_ld(int M, NumericVector logv, NumericVector alpha, NumericVector logtaun, double rel_tol);
-RcppExport SEXP _sumgamma_compute_w_fft_ld(SEXP MSEXP, SEXP logvSEXP, SEXP alphaSEXP, SEXP logtaunSEXP, SEXP rel_tolSEXP) {
-BEGIN_RCPP
-    Rcpp::RObject rcpp_result_gen;
-    Rcpp::RNGScope rcpp_rngScope_gen;
-    Rcpp::traits::input_parameter< int >::type M(MSEXP);
-    Rcpp::traits::input_parameter< NumericVector >::type logv(logvSEXP);
-    Rcpp::traits::input_parameter< NumericVector >::type alpha(alphaSEXP);
-    Rcpp::traits::input_parameter< NumericVector >::type logtaun(logtaunSEXP);
-    Rcpp::traits::input_parameter< double >::type rel_tol(rel_tolSEXP);
-    rcpp_result_gen = Rcpp::wrap(compute_w_fft_ld(M, logv, alpha, logtaun, rel_tol));
-    return rcpp_result_gen;
-END_RCPP
-}
-// compute_mixture_weights_cpp
-List compute_mixture_weights_cpp(NumericVector alpha, NumericVector tau, int M, double rel_tol);
-RcppExport SEXP _sumgamma_compute_mixture_weights_cpp(SEXP alphaSEXP, SEXP tauSEXP, SEXP MSEXP, SEXP rel_tolSEXP) {
-BEGIN_RCPP
-    Rcpp::RObject rcpp_result_gen;
-    Rcpp::RNGScope rcpp_rngScope_gen;
-    Rcpp::traits::input_parameter< NumericVector >::type alpha(alphaSEXP);
-    Rcpp::traits::input_parameter< NumericVector >::type tau(tauSEXP);
-    Rcpp::traits::input_parameter< int >::type M(MSEXP);
-    Rcpp::traits::input_parameter< double >::type rel_tol(rel_tolSEXP);
-    rcpp_result_gen = Rcpp::wrap(compute_mixture_weights_cpp(alpha, tau, M, rel_tol));
-    return rcpp_result_gen;
-END_RCPP
-}
-// gauss_legendre_nodes
-List gauss_legendre_nodes(int n);
-RcppExport SEXP _sumgamma_gauss_legendre_nodes(SEXP nSEXP) {
-BEGIN_RCPP
-    Rcpp::RObject rcpp_result_gen;
-    Rcpp::RNGScope rcpp_rngScope_gen;
-    Rcpp::traits::input_parameter< int >::type n(nSEXP);
-    rcpp_result_gen = Rcpp::wrap(gauss_legendre_nodes(n));
+    rcpp_result_gen = Rcpp::wrap(dsumgamma_inv_cpp(x_in, mu, nn, alpha_in, b_in, ab_in, a2_in, nodes_x, nodes_w, log_d));
     return rcpp_result_gen;
 END_RCPP
 }
 
 static const R_CallMethodDef CallEntries[] = {
-    {"_sumgamma_psumgamma1_cpp", (DL_FUNC) &_sumgamma_psumgamma1_cpp, 11},
-    {"_sumgamma_dsumgamma1_cpp", (DL_FUNC) &_sumgamma_dsumgamma1_cpp, 10},
-    {"_sumgamma_psumgamma_series_cpp", (DL_FUNC) &_sumgamma_psumgamma_series_cpp, 9},
-    {"_sumgamma_dsumgamma_series_cpp", (DL_FUNC) &_sumgamma_dsumgamma_series_cpp, 6},
-    {"_sumgamma_rsumgamma_series_cpp", (DL_FUNC) &_sumgamma_rsumgamma_series_cpp, 5},
+    {"_sumgamma_rsumgamma_direct_cpp", (DL_FUNC) &_sumgamma_rsumgamma_direct_cpp, 5},
     {"_sumgamma_compute_w_fft_ld", (DL_FUNC) &_sumgamma_compute_w_fft_ld, 5},
-    {"_sumgamma_compute_mixture_weights_cpp", (DL_FUNC) &_sumgamma_compute_mixture_weights_cpp, 4},
-    {"_sumgamma_gauss_legendre_nodes", (DL_FUNC) &_sumgamma_gauss_legendre_nodes, 1},
+    {"_sumgamma_psumgamma_mix_cpp", (DL_FUNC) &_sumgamma_psumgamma_mix_cpp, 9},
+    {"_sumgamma_dsumgamma_mix_cpp", (DL_FUNC) &_sumgamma_dsumgamma_mix_cpp, 6},
+    {"_sumgamma_aggregate_gamma_params_cpp", (DL_FUNC) &_sumgamma_aggregate_gamma_params_cpp, 3},
+    {"_sumgamma_gauss_legendre_cpp", (DL_FUNC) &_sumgamma_gauss_legendre_cpp, 1},
+    {"_sumgamma_psumgamma_inv_cpp", (DL_FUNC) &_sumgamma_psumgamma_inv_cpp, 11},
+    {"_sumgamma_psumgamma1_cpp", (DL_FUNC) &_sumgamma_psumgamma1_cpp, 11},
+    {"_sumgamma_dsumgamma_inv_cpp", (DL_FUNC) &_sumgamma_dsumgamma_inv_cpp, 10},
     {NULL, NULL, 0}
 };
 
