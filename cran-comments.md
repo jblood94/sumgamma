@@ -6,10 +6,9 @@
 
 ## Test environments
 
-* Local Windows 10 x64 (R 4.6.1, GCC 14.3.0, `--as-cran`, `-Wall -pedantic`)
-* Win-Builder (R-devel and R-release) — *pending*
-* macOS Builder (Apple Silicon / R-release) — *pending*
-* R-hub (Linux GCC/Clang) — *pending*
+* Local Windows 10 x64 (R 4.6.1, GCC 14.3.0, `--as-cran`, `-Wall -pedantic`): 0 errors, 0 warnings, 0 notes
+* macOS Builder (Apple Silicon, R-release): OK (0 errors, 0 warnings, 0 notes)
+* R-hub v2 (`linux`, `windows`, `macos-arm64`, `ubuntu-clang`, `nold` on R-devel): all passed (0 errors, 0 warnings, 0 notes)
 
 ## Downstream dependencies
 
