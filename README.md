@@ -8,13 +8,13 @@ Built on **C++17** and **Rcpp** with **zero external R package dependencies** be
 
 ---
 
-## ✨ Key Features & Numerical Architecture
+## Key Features & Numerical Architecture
 
 | Component | Algorithm | Highlights |
 | :--- | :--- | :--- |
-| **80-bit FFT Mixture** | Moschopoulos (1985) infinite Gamma mixture via an 80-bit `long double` Radix-2 FFT (`compute_w_fft_ld`) with active-set shrinking and Poisson-windowed C++ evaluation. | Pushes the FFT noise floor from $10^{-12}$ (64-bit) down to $10^{-16}$; supports exact categorical-Gamma sampling. |
+| **80-bit FFT Mixture** | Moschopoulos (1985) truncated infinite Gamma mixture via an 80-bit `long double` Radix-2 FFT (`compute_w_fft_ld`) with active-set shrinking and Poisson-windowed C++ evaluation. | Pushes the FFT noise floor from $10^{-12}$ (64-bit) down to $10^{-16}$; supports exact categorical-Gamma sampling. |
 | **Saddlepoint Contour Integral** | Unified Bromwich / Gil-Pelaez contour shifted to $s = \hat{t} + iz$ (`psumgamma_inv_cpp`, `dsumgamma_inv_cpp`) with hyperbolic singularity scaling, geometric midpoint splitting, Wynn's $\epsilon$-algorithm, and $\mathcal{O}(1)$ suffix-moment Taylor acceleration. | Computes $\log F(x)$ ($x < \mu$) and $\log S(x)$ ($x > \mu$) directly with $\mathcal{O}(N)$ memory and zero subtractive cancellation. |
-| **Adaptive Hyman Log-Splines** | Leave-Half-Out (Richardson) adaptive knot refinement in $(\log x, \log p)$ space with $C^1$ log-linear tail clamping and 1-step Newton-polished quantile inversion. | $\le 10^{-12}$ CDF/SF error with nanosecond $\mathcal{O}(1)$ evaluation and guaranteed monotonicity on $(-\infty, \infty)$. |
+| **Adaptive Hyman Log-Splines** | Leave-Half-Out (Richardson) adaptive knot refinement in $(\log x, \log p)$ space with $C^1$ log-linear tail clamping and 1-step Newton-polished quantile inversion. | $\le 10^{-12}$ CDF/SF error with $\mathcal{O}(1)$ evaluation and guaranteed monotonicity on $(-\infty, \infty)$. |
 | **Exact Closed-Form Moments** | Analytical cumulants $\kappa_m = (m-1)! \sum \alpha_i \tau_i^{-m}$ and complete Bell polynomial recursion (`msumgamma`). | Exact mean, variance, skewness, excess kurtosis, and raw/central moments in $\mathcal{O}(K)$ time. |
 
 **Note on Deep-Tail Accuracy ($p < 10^{-15}$):**
@@ -22,7 +22,7 @@ The `"spline"` and `"mixture"` methods target probabilities down to $e^{-35} \ap
 
 ---
 
-## 📦 Installation
+## Installation
 
 Requires a C++17-compatible compiler (`Rtools` on Windows, `Xcode` CLI tools on macOS, or `g++`/`clang++` on Linux).
 
